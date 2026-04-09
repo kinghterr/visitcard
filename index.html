@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя визитка</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: #fff;
+        }
+
+        .hero img {
+            width: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        section {
+            padding: 40px 20px;
+            background: white;
+            margin: 10px 0;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                flex-direction: column;
+                margin-top: 10px;
+            }
+
+            nav ul li {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <h1>Моя визитка</h1>
+                <ul>
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#skills">Навыки</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   <div class="hero">
+        <img src="https://i.pinimg.com/originals/51/9a/62/519a62e89c09cdd50bc62da8c9b881f5.png" alt="Фото">
+        <h2>Максут Нуржан</h2>
+        <p>Начинающий веб-разработчик</p>
+    </div>
+    <section id="about" class="container">
+        <h2>Обо мне</h2>
+        <p>Я изучаю веб-разработку и создаю современные сайты.</p>
+        <p>Мне нравится дизайн, программирование и развитие в IT.</p>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>Навыки</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Основы JavaScript</li>
+            <li>Работа с Git</li>
+        </ul>
+    </section>
+
+    <section id="contacts" class="container">
+        <h2>Контакты</h2>
+        <p>Email: uing241@gmail.com</p>
+        <p>Телефон: +7 776 870 18 76</p>
+        <p>Telegram: @Rappturee</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Максут Нуржан</p>
+    </footer>
+
+</body>
+</html>
